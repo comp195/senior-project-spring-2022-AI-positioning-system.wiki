@@ -18,11 +18,13 @@ Plan 2
 
 
 Snapshot 2
-Updated project plan:
+Updated project plan: 
+The code about finding the similarity of pictures is done. The image Identification & image search code is already tested. The Balance aHash, Image Binarization, and Compared aHash is finished but hasn't been tested and debugged yet. The picture database is built. And the first group has 3 similar pictures of Yosemite's natural parky and one of the pictures has the print name on it. 
 
-List activities behind schedule:
+List activities behind schedule: 
+My finding text or numbers in the picture part is very hard because I try to solve the clear problem. But I still cannot fix it by OCR. Also, my similar part needs to finish the test.
 
-Next:
+Next: I will code the find the text part without a clear problem and use tesseract-OCR(web) to help me with this part.
 
 Callenges: (find text & number):
 Still Learning about scanning the picture using Optical Character Recognition(OCR) problem. Try to use text detection, character segmentation, and Character classification to clear the text.
