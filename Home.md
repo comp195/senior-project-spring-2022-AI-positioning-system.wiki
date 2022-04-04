@@ -19,7 +19,7 @@ Plan 2
 
 Snapshot 2
 Updated project plan: 
-The code about finding the similarity of pictures is done. The image Identification & image search code is already tested. The Balance aHash, Image Binarization, and Compared aHash is finished but hasn't been tested and debugged yet. The picture database is built. And the first group has 3 similar pictures of Yosemite's natural parky and one of the pictures has the print name on it. 
+The code about finding the similarity of pictures is done. The image Identification & image search code is already tested. The Balance aHash, Image Binarization, and Compared aHash are finished but haven't been tested and debugged yet. The picture database is built. And the first group has 3 similar pictures of Yosemite's natural parky and one of the pictures has the print name on it. 
 
 List activities behind schedule: 
 My finding text or numbers in the picture part is very hard because I try to solve the clear problem. But I still cannot fix it by OCR. Also, my similar part needs to finish the test.
@@ -29,12 +29,10 @@ Next: I will code the find the text part without a clear problem and use tessera
 Callenges: (find text & number):
 Still Learning about scanning the picture using Optical Character Recognition(OCR) problem. Try to use text detection, character segmentation, and Character classification to clear the text.
 
-Special notes:  There is currently a problem with the text in the scanner and the text &number extraction. My code cannot precise, and location the white block for the text. I research some Scan the picture using Optical Character Recognition (OCR) essay and paper to help me to solve the problem of clarity, but it does not work for now. The current progress about finding similarities is complete but not tested yet. The image database for the first group has been compiled, and there are three similar images. And the first image has print text.
+Special notes:  There is currently a problem with the text in the scanner and the text &number extraction. My code cannot precise, and the location of the white block for the text. I research some Scan the picture using Optical Character Recognition (OCR) essay and paper to help me to solve the problem of clarity, but it does not work for now. The current progress about finding similarities is complete but not tested yet. The image database for the first group has been compiled, and there are three similar images. And the first image has print text.
 
 ![image](https://user-images.githubusercontent.com/72994790/159208666-679dd39f-495b-410c-8a85-be85727e0c62.png)
 
 ![image](https://user-images.githubusercontent.com/72994790/159208881-efcc619b-2317-4bba-b52a-d34e518b0497.png)
 
-
-//
 
