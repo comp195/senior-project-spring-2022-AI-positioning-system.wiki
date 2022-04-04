@@ -35,4 +35,18 @@ Special notes:  There is currently a problem with the text in the scanner and th
 
 ![image](https://user-images.githubusercontent.com/72994790/159208881-efcc619b-2317-4bba-b52a-d34e518b0497.png)
 
+Snapshot 3
+Updated project plan: 
+The code about finding the similarity of pictures is done. The code of find location is finished. I test it, and it can give the correct country and place location. For example, in the picture database, 1 will show the Yosemite national park and America. 
+
+List activities behind schedule: 
+Finding text or numbers in the picture part is very hard. I change my mind and I use the tesseract-OCR to find the scan the message from the picture. I have already downloaded the web member and try to make my code work. But the text does not work. Only the number can find and print from pictures. 
+
+Next: I will code the main menu part and make sure all my code connects. And I will keep working with the OCR  part.
+
+Challenges: the tesseract-OCR web may not very fit my requirements. So, I need to keep changing my code to make sure my  Optical Character Recognition(OCR) code can get clear text and number info from pictures. 
+
+Special notes:  There is currently a problem with the text in the scanner and the text &number extraction. My find location part code is almost done and it can find the correct area location. 
+
+![image](https://user-images.githubusercontent.com/72994790/161510243-fe3e3574-7930-4d1f-8d0d-b7a854ccc437.png)
 
