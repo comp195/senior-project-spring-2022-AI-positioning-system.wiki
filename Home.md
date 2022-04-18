@@ -63,4 +63,8 @@ Challenges: the tesseract-OCR web may not very fit my requirements. So, I need t
 
 Special notes: My find location part code is done and it can find the correct area location. And this location code is connected to the picture database, so it can find my system. But I still need to connect this with other parts to complete the main part. 
 
+![image](https://user-images.githubusercontent.com/72994790/163767534-8d3fa251-b2d3-4ed3-b0ff-5c9bcf577d25.png)
+
+![image](https://user-images.githubusercontent.com/72994790/163767398-decfc3ea-3226-41dd-8c08-20a3ef74badc.png)
+
 
