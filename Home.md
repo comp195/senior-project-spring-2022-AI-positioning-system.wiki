@@ -50,3 +50,17 @@ Special notes:  There is currently a problem with the text in the scanner and th
 
 ![image](https://user-images.githubusercontent.com/72994790/161510243-fe3e3574-7930-4d1f-8d0d-b7a854ccc437.png)
 
+Snapshot 3
+Updated project plan: 
+create the main part and connect ORC code to the web. now the picture database can connect with the ORC code. updated new wiki, find text& numbers, and readme files. Moreover, I finish the test to find the location part by training model. 
+
+List activities behind schedule: 
+Need to connect similar parts with the main code together and finish testing the find location part.
+
+Next: I will keep connecting all the things together. And I will keep working with the test OCR part.
+
+Challenges: the tesseract-OCR web may not very fit my requirements. So, I need to keep changing my code to make sure my  Optical Character Recognition(OCR) code can get clear text and number info from pictures. 
+
+Special notes: My find location part code is done and it can find the correct area location. And this location code is connected to the picture database, so it can find my system. But I still need to connect this with other parts to complete the main part. 
+
+
