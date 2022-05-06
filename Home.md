@@ -50,7 +50,7 @@ Special notes:  There is currently a problem with the text in the scanner and th
 
 ![image](https://user-images.githubusercontent.com/72994790/161510243-fe3e3574-7930-4d1f-8d0d-b7a854ccc437.png)
 
-Snapshot 3
+Snapshot 4
 Updated project plan: 
 create the main part and connect ORC code to the web. now the picture database can connect with the ORC code. updated new wiki, find text& numbers, and readme files. Moreover, I finish the test to find the location part by training model. 
 
@@ -67,4 +67,13 @@ Special notes: My find location part code is done and it can find the correct ar
 
 ![image](https://user-images.githubusercontent.com/72994790/163767398-decfc3ea-3226-41dd-8c08-20a3ef74badc.png)
 
+Snapshot 4
+Updated project: 
 
+List activities behind schedule: 
+
+Next: I will be doing my poster presentation on May 7.
+
+Challenges:  
+
+Special notes: 
