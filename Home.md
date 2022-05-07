@@ -57,7 +57,7 @@ create the main part and connect ORC code to the web. now the picture database c
 List activities behind schedule: 
 Need to connect similar parts with the main code together and finish testing the find location part.
 
-Next: I will keep connecting all the things together. And I will keep working with the test OCR part.
+Next: I will keep connecting all the things. And I will keep working with the test OCR part.
 
 Challenges: the tesseract-OCR web may not very fit my requirements. So, I need to keep changing my code to make sure my  Optical Character Recognition(OCR) code can get clear text and number info from pictures. 
 
@@ -67,15 +67,17 @@ Special notes: My find location part code is done and it can find the correct ar
 
 ![image](https://user-images.githubusercontent.com/72994790/163767398-decfc3ea-3226-41dd-8c08-20a3ef74badc.png)
 
-Snapshot 4
-Updated project: 
+Snapshot 5
+Updated project: Change some detailed data(use the web to find lat&lon location ) for the find location part. Finish testing all the code and debug it. The OCR part is running well and it successfully connects with the similarity part. Moreover, I finish the poster presentation slides and output file for this project.
 
-List activities behind schedule: 
+List activities behind schedule: All the part is complete.
 
 Next: I will be doing my poster presentation on May 7.
 
-Challenges:  
+Challenges:  The training model is hard to connect with other parts. And it is possible the ORC cannot read the blurry messages.
 
-Special notes: 
+Special notes: I post my training data and test data to find the location part to train the model and get the correct location. My output file includes all the detail for each part output picture. 
 
-![image](https://user-images.githubusercontent.com/72994790/167240479-3eeb043c-76a8-4aab-b219-cb2d8a5af31f.png)
+
+[test_pictures_2.pdf](https://github.com/comp195/senior-project-spring-2022-AI-positioning-system/files/8644556/test_pictures_2.pdf)
+
