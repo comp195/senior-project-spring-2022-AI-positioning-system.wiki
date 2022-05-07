@@ -77,3 +77,5 @@ Next: I will be doing my poster presentation on May 7.
 Challenges:  
 
 Special notes: 
+
+![image](https://user-images.githubusercontent.com/72994790/167240479-3eeb043c-76a8-4aab-b219-cb2d8a5af31f.png)
