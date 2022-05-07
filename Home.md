@@ -79,6 +79,7 @@ Challenges:  The training model is hard to connect with other parts. And it is p
 Special notes: I post my training data and test data to find the location part to train the model and get the correct location. My output file includes all the detail for each part output picture. 
 
 ![image](https://user-images.githubusercontent.com/72994790/167241034-13bbd27c-0927-4ab8-9fdb-8db80d965176.png)
+
 ![image](https://user-images.githubusercontent.com/72994790/167241157-50d30d6c-161a-46b2-a84d-adb7ea934474.png)
 
 [test_pictures_2.pdf](https://github.com/comp195/senior-project-spring-2022-AI-positioning-system/files/8644556/test_pictures_2.pdf)
